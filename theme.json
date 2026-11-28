@@ -1,0 +1,9 @@
+{
+  "name": "PDF Dark Mode Toggle",
+  "description": "Toolbar button that toggles the user.pdf.invert pref, which gates a pdf.js invert rule in userContent.css.",
+  "scripts": {
+    "pdf-invert-toggle.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  }
+}
